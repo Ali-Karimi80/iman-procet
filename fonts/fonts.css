@@ -1,0 +1,24 @@
+@font-face {
+  font-family: "Vazir-Light";
+  src: url(./Vazir-Light.woff);
+}
+
+@font-face {
+  font-family: "Vazir-Regular";
+  src: url(./Vazir-Regular.woff);
+}
+
+@font-face {
+  font-family: "Vazir-Medium";
+  src: url(./Vazir-Medium.woff);
+}
+
+@font-face {
+  font-family: "Vazir-Bold";
+  src: url(./Vazir-Bold.woff);
+}
+
+@font-face {
+  font-family: "Vazir-Black";
+  src: url(./Vazir-Black.woff);
+}
